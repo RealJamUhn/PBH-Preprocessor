@@ -1,0 +1,21 @@
+# Fermi data and outputs (large, public, reproducible)
+*.fits
+*.fit
+fermi_data_training/
+fermi_spacecraft_training/
+filtered_week_*.fits
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets
+.env
